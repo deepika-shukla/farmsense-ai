@@ -1,0 +1,19 @@
+# Google ADK (manages its own sub-deps: google-genai, mcp, uvicorn, fastapi, etc.)
+google-adk==1.0.0
+
+# AlloyDB
+google-cloud-alloydb-connector[asyncpg]
+pgvector
+
+# Vision / ML
+Pillow
+numpy
+
+# Translation
+google-cloud-translate
+
+# Additional utilities not in google-adk
+pydantic-settings
+python-multipart
+python-dotenv
+Deprecated
